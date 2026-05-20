@@ -1,0 +1,1 @@
+worker: python tatfollower_bot.py
